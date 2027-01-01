@@ -3,3 +3,8 @@
 __pycache__/
 .pytest_cache/
 data/
+
+# Secrets and local environment files
+.env.*
+!.env.example
+*.pem
